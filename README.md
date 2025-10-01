@@ -1,67 +1,62 @@
 <div align="center">
-  <img src="https://i.imgur.com/G5yNfL2.gif" alt="Goku Super Saiyajin" width="450">
-  <h1>Olá, Mundo! 🐉🚀</h1>
-  <h2>Sou [SEU NOME], e meu Nível de Poder no GitHub...</h2>
-  <img src="https://i.imgur.com/vH9iO04.gif" alt="Vegeta It's Over 9000" width="300">
+  <img src="https://i.imgur.com/K1Lg0jZ.gif" alt="Universo em movimento" width="100%">
+  <h1>🌌 Olá, viajante!</h1>
+  <h2>Bem-vindo(a) ao meu cantinho no cosmos. Sou [SEU NOME].</h2>
 </div>
 
 ---
 
-### 🐲 Minha Jornada Saiyajin: Aumentando o Ki
+### 🚀 Minha Jornada pelo Espaço do Código
 
-Minha missão é clara: **treinar, evoluir e dominar novas técnicas de programação**. Como um verdadeiro Guerreiro Z, estou sempre em busca de novos desafios para superar meus limites.
+Cada linha de código é uma nova galáxia a ser explorada. Minha missão é construir mundos digitais e desvendar os mistérios da programação.
 
--   🔭 Atualmente, estou focado em aprimorar minhas habilidades em **[SUA TECNOLOGIA ATUAL]**.
--   🌱 Estou aprendendo e explorando os segredos do **[SUA PRÓXIMA TECNOLOGIA OU ÁREA]**.
--   ⚡ Se meu Nível de Poder atingir o máximo, pode ser que eu exploda um planeta! Mas aqui, a única coisa que explode é a minha produtividade.
--   💬 Se precisar de uma ajuda para uma "luta" ou um "treinamento", pode me chamar.
+-   🔭 Atualmente, estou mapeando as constelações de **[SUA TECNOLOGIA ATUAL]**.
+-   🌱 Estou aprendendo a criar novas estrelas com **[SUA PRÓXIMA TECNOLOGIA OU ÁREA]**.
+-   ⚡ Sempre me movendo na velocidade da luz para entregar projetos incríveis!
+-   💬 Precisa de um companheiro de tripulação? Me chame para uma expedição!
 
 ---
 
-### 💥 Técnicas de Luta (Tech Stack)
+### ✨ Ferramentas da Minha Nave (Tech Stack)
 
-Aqui estão as técnicas que uso para derrotar os bugs e criar projetos incríveis.
+Estas são as tecnologias que me ajudam a navegar pelo vasto universo do desenvolvimento.
 
-**Domínio Saiyajin:**
+**Linguagens Estelares:**
 <p align="left">
   <a href="#"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"></a>
-  <a href="#"><img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"></a>
   <a href="#"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"></a>
+  <a href="#"><img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white"></a>
 </p>
 
-**Super Sayajin 1:**
+**Frameworks Galácticos:**
 <p align="left">
   <a href="#"><img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"></a>
   <a href="#"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"></a>
   <a href="#"><img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white"></a>
 </p>
 
-**Super Sayajin Blue:**
+**Bases de Dados de Asteroides:**
 <p align="left">
-  <a href="#"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"></a>
-  <a href="#"><img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"></a>
   <a href="#"><img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"></a>
+  <a href="#"><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"></a>
 </p>
 
 ---
 
-### 📊 Nível de Poder em Combate (Estatísticas do GitHub)
+### 📊 Minha Órbita no GitHub (Estatísticas)
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=dark" alt="Estatísticas do GitHub">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=dark" alt="Linguagens mais usadas">
-</p>
-<p align="center">
-  <img src="https://media.giphy.com/media/l41JRsUe7yFh5Hq1i/giphy.gif" alt="Gohan Super Saiyajin 2" width="400">
+  <img src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=dark&hide_border=true&title_color=94d1f2&icon_color=79ff97&text_color=ffffff&bg_color=000000">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=dark&hide_border=true&title_color=94d1f2&icon_color=79ff97&text_color=ffffff&bg_color=000000">
 </p>
 
 > **Observação:** Para que as estatísticas funcionem, substitua `SEU-USUARIO` pelo seu nome de usuário do GitHub nos links acima.
 
 ---
 
-### 🤝 Vamos nos Conectar e Treinar!
+### 🤝 Vamos nos Conectar e Explorar!
 
-Quer fazer parte da minha equipe? Me encontre nestas plataformas.
+Encontre-me em outras galáxias:
 
 <p align="center">
   <a href="https://www.linkedin.com/in/[SEU-LINKEDIN]/" target="_blank">
@@ -78,9 +73,7 @@ Quer fazer parte da minha equipe? Me encontre nestas plataformas.
 ---
 
 <div align="center">
-  <img src="https://i.imgur.com/eE2k8lO.gif" alt="Shenron" width="300">
+  <img src="https://i.imgur.com/3Yp7y7z.gif" alt="Astronauta programando" width="200">
   <br>
-  **"Você pode me desafiar. Me vença. Você é forte. É um verdadeiro guerreiro."**
-  <br>
-  <small>- Gohan</small>
+  **"O código é o meu foguete, e o universo, o meu playground."**
 </div>
